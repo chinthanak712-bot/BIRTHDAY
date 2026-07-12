@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+   <title>Happy Birthday!</title>
+  <style>
+     header {
+      background: linear-gradient(to right, peachpuff, rgb(243, 221, 225));
+      padding: 15px;
+      color:black;
+      font-size: 1.0em;
+      animation: bounce 2s infinite;
+      font-family: Arial, sans-serifbold;
+      font-weight: bold;
+     }
+    body {
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      background: linear-gradient(to right, peachpuff, rgb(243, 221, 225));
+      text-align: center;
+      margin:0;
+      padding: 0;
+    }
+    
+    input, textarea {
+      padding: 5px;
+      margin: 5px;
+      border-radius: 5px;
+      border: 1px solid #cdb9b9;
+    }
+    button {
+      background-color: #ff99cc;
+      color: white;
+      border: none;
+      
+      border-radius: 5px;
+      cursor: pointer;
+      width: 150px;
+      padding: 12px;
+    }
+    button:hover {
+      background-color: #ad5e95;
+    }
+    @media(max-width:768px){
+      p{
+        font-size: 5px;
+      }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    </style>
+</head>
+    <body>
+    <header>🎉Happy Birthday Hubby 🫂😙❤️</header>
+    <h5>(Unlock the Surprise)</h5>
+    
+    <input type="password" id="password" placeholder="Enter your nickname">
+  <button onclick="revealSurprise()">Unlock</button>
+  <div id="surprise" style="display:none; margin-top:20px;font-size: 20px;line-height: 1.6;
+  font-weight: bold;"> </div>
+  
+      
+    <script>
+
+    // Hidden Surprise
+  function revealSurprise() {
+    const password = document.getElementById("password").value;
+    if (password === "neechu") {
+      window.location.href="surprise.html";
+      
+      
+        
+    }
+        else {
+          alert("Wrong password! Try again.");
+      }
+    }
+  </script>
+    </body>
+</html>

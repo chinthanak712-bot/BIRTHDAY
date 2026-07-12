@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  
+  <title>Happy Birthday!</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      background: linear-gradient(to right, peachpuff, rgb(243, 221, 225));
+      text-align: center;
+      margin:0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(to right, peachpuff, rgb(243, 221, 225));
+      padding: 15px;
+      color:black;
+      font-size: 1.0em;
+      animation: bounce 2s infinite;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+    }
+    
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    
+    
+    
+    
+    input, textarea {
+      padding: 5px;
+      margin: 5px;
+      border-radius: 5px;
+      border: 1px solid #cdb9b9;
+    }
+    button {
+      background-color: #ff99cc;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #ad5e95;
+    }
+    p {
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: bold;
+}
+    @media(max-width:768px){
+      p{
+        font-size: 5px;
+    }
+      
+      
+      .container{
+        position: relative;
+        display: inline-block;
+      }
+      
+      .download-btn{
+        position:absolute;
+        bottom: 10px;
+        left: 10px;
+        background-color: #007BFF;
+        color: white;
+        padding: 8px 15px;
+        }
+      .download-btn:hover{
+        background-color: #0056b3;
+      }
+    }
+    .condition{
+  width: fit-content;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.condition p{
+  margin: 8px 0;
+  font-size: 15px;
+}
+    
+  </style>
+</head>
+<body>
+  <header>🎉Happy Birthday Hubby 🫂😙❤️</header>
+
+  
+
+  <h4>Dadana onji surprise🎉 undu pandh ethe atha😁, So here is the surprise 🎉</h4>
+  <h4> (First accept the conditions and unlock using password🔓😊)</h4>
+  <h4>Conditions</h4>
+  <div class="condition">
+  <p>🔹 Yanan mathra moke malpodu</p>
+  <p>🔹 Yank nera bali</p>
+</div>
+  
+
+    <label>
+      <input type="checkbox" id="agreeCheck">
+      I agree to this conditions😁
+    </label>
+    <br><br>
+    <button onclick="continueToSurprise()">I agree</button>
+  
+  
+ 
+  
+  <script>
+    function continueToSurprise(){
+      const check=document.getElementById("agreeCheck");
+      if(check.checked){
+        window.location.href="unlock.html";
+      }
+      else{
+        alert("Please accept the conditions first.");
+      }
+    }
+  </script>
+  
+</body>
+</html>

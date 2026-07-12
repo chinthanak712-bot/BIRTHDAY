@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  
+  <title>Happy Birthday!</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, peachpuff, rgb(243, 221, 225));
+      text-align: center;
+      margin:0;
+      padding: 0;
+    }
+    
+    
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    
+    
+    .photo {
+  width: 90%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+  margin: 10px;
+}
+    
+    
+    input, textarea {
+  width: 90%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #cdb9b9;
+  box-sizing: border-box;
+}
+    button {
+      background-color: #ff99cc;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: small;
+    }
+    button:hover {
+      background-color: #ad5e95;
+    }
+    p{
+      font-size: 20px;
+      line-height: 1.6;
+      font-weight: bold;
+    }
+    @media(max-width:700px){
+  p{
+    font-size: 15px;
+  }
+}
+    
+      .container{
+        position: relative;
+        display: inline-block;
+      }
+      
+      .download-btn{
+        position:absolute;
+        top: 8px;
+        right: 8px;
+        background-color: #007BFF;
+        color: white;
+        padding: 2px 5px;
+        }
+      .download-btn:hover{
+        background-color: #0056b3;
+      }
+    
+    
+    
+  </style>
+</head>
+<body>
+  
+
+  
+  <p>Happy Birthday to my kandanii❤️😘. yeppala kusiyad eppule & stay healthy🫂😙.
+      All your dreams comes true❤️🫂. sorry kopa barpapuneg matha 😊 seriously ynk ereda patherandhe epparag apuji paa🫂
+      Er yeppala yana ottige eppar atha😔. 
+      I hope this mini surprise brings a smile to your face🤗❤️
+      You are the most amazing person I have ever seen!😊💕
+      I love you always and forever babachuuu😘😘. Once agian Happy Birthday Neechu❤️😘
+      love you lot❤️😙
+       </p>
+       
+       <div class="container">
+  <img class="photo" src="image.jpg" alt="Memory">
+  <br>
+  <a href="image.jpg" download class="download-btn">⬇</a>
+</div>
+
+<div class="container">
+  <img class="photo" src="image1.jpg" alt="Memory">
+  <br>
+  <a href="image1.jpg" download class="download-btn">⬇</a>
+</div>
+  <script>
+window.onload = function () {
+    for (let i = 0; i < 150; i++) {
+        let star = document.createElement("div");
+        star.innerHTML = "✨";
+        star.style.position = "fixed";
+        star.style.left = Math.random() * window.innerWidth + "px";
+        star.style.top = Math.random() * window.innerHeight + "px";
+        star.style.fontSize = (20 + Math.random() * 20) + "px";
+        star.style.pointerEvents = "none";
+        star.style.zIndex = "9999";
+        document.body.appendChild(star);
+
+        setTimeout(() => {
+            star.remove();
+        }, 3000);
+    }
+};
+</script>
+</body>
+</html>  

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  
+  <title>Happy Birthday!</title>
+  <style>
+     body {
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+      background: linear-gradient(to right, peachpuff, rgb(243, 221, 225));
+      text-align: center;
+      margin:0;
+      padding: 0;
+    }
+    </style>
+</head>
+<input type="password" id="password" placeholder="Enter password">
+  <button onclick="revealSurprise()">Unlock</button>
+  <div id="surprise" style="display:none; margin-top:20px;font-size: 20px;line-height: 1.6;
+  font-weight: bold;"> </div>
+  <script>
+
+    // Hidden Surprise
+  function revealSurprise() {
+    const password = document.getElementById("password").value;
+    if (password === "08072006") {
+      window.location.href="lock.html";
+      
+      
+        
+    }
+        else {
+          alert("Wrong password! Try again.");
+      }
+    }
+  </script>
+    </body>
+</html>
+  
